@@ -268,7 +268,7 @@ def create_interface():
                     label="提示词 (Prompt)",
                     placeholder="请输入视频描述，例如：一只小猫在森林中奔跑...",
                     lines=3,
-                    value="Two anthropomorphic cats in comfy boxing gear and bright gloves fight intensely on a spotlighted stage."
+                    value=""
                 )
                 
                 image_input = gr.Image(
@@ -281,7 +281,7 @@ def create_interface():
                     label="DASH API Key (可选)",
                     placeholder="使用 Dashscope 扩展时需要",
                     type="password",
-                    value="sk-bc9b9da4919542fbb7cda7721d41df20"
+                    value=""
                 )
                 
                 with gr.Row():
